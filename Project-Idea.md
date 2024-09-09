@@ -1,4 +1,4 @@
-Find likeminded people and interact based on interests and locations.
+# Find likeminded people and interact based on interests and locations
 
 _An open and decentralized platform that everyone can run or participate in._
 
@@ -8,23 +8,22 @@ _An open and decentralized platform that everyone can run or participate in._
 >
 > "I want to build a sustainable community"
 
-# Profiles, Interests, Locations
+## Profiles, Interests, Locations
 
-You can create multiple profiles, like "Sports", "Work", "Family", "Private". In each Profile you collect your "interests". Any interest can easily be created or you find existing ones in a friends profile. 
+You can create multiple profiles, like "Sports", "Work", "Family", "Private". In each Profile you collect your "interests". Any interest can easily be created or you find existing ones in a friends profile.
 When you are traveling or changing locations frequently, you can add multiple "locations of interest".
 
-That creates local communities around various "interests". Connect and participate locally with likeminded people. 
+That creates local communities around various "interests". Connect and participate locally with likeminded people.
 And even global communities can start to interact worldwide.
 
-# Interactions
+## Interactions
 
 Interactions are specific to interests and locations.
 
 * Communication: Chats, Feeds, Social, Travel Diary
 * Interaction in real live: Events, Gatherings, Meetups, Turnaments
-* Know how sharing: Wiki, 
+* Know how sharing: Wiki,
 * Governance: Discussions, Voting, Express Trust
 * ...
 
 A plugin architecture shall allow to add any kind of activity / interaction.
-

@@ -1,1 +1,1 @@
-Welcome to the tribelike wiki!
+# Welcome to the tribelike wiki
