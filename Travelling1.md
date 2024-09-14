@@ -1,1 +1,0 @@
-While traveling I want to find communities in the location I will go next.
