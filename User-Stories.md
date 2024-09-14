@@ -1,1 +1,0 @@
-[#11](https://github.com/toplocs/tribelike/issues/11)
