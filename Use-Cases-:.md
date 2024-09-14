@@ -13,9 +13,6 @@ Discover for yourself what your interests are
 Stay active in communitites which are important for you
 Participate in local Communities
 
-### Related issues: 
-[#11](https://github.com/toplocs/tribelike/issues/11)
-
 
 ## Connecting: 
 I want to interact with other users on the platform. (e.g. follow, chat, see public profile and public activities). 
