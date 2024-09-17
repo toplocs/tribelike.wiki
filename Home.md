@@ -1,5 +1,8 @@
 # Welcome to the tribelike wiki
 
+first: en
+
+
 
 ## Pages
 
@@ -14,6 +17,10 @@
 
 ### Profile Detail View - My own (Not yet)
 - See own Interests, Locations and other details
+- OnBoarding: Top10 most active, to find my first Interests
+- Discovery: Top active Interests in my locations
+- Discovery: How to find locations? Where am I?
+- Connect: ...
 
 ### Profile Detail View - Other ones (Not yet)
 - Common Interests, Locations
