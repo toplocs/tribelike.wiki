@@ -51,4 +51,6 @@ first: en
 
 ### Location Find View - all (With visual map)
 
+The new feature was introduced in [structure](https://github.com/toplocs/tribelike/tree/structure).
+
 
