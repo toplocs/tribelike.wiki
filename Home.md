@@ -41,7 +41,7 @@ first: en
 - Profiles
 - Activities
 
-### Interest List View - all (Only Search for now)
+### Interest Find View - all (Only Search for now)
 - Extremely many --> Search / Filter
 - Navigate hierarchy
   - Parent
@@ -49,6 +49,6 @@ first: en
 
 ### Location Detail View (LocationsView)
 
-### Location List / Map View - all
+### Location Find View - all (With visual map)
 
 
