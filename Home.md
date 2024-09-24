@@ -1,3 +1,3 @@
-# TopLocs 
+# TopLocs Demo
 
-Demo: toplocs.com
+Demo: [toplocs.com](toplocs.com)
