@@ -5,6 +5,7 @@
 
 ## Page Layouts
 
+- Settings: <Plugin>
 - LandingView
   - Login / Register
   - Suchfeld (MainView)
@@ -20,13 +21,25 @@
 - _Discovery_: Top active Interests in my locations
 - _Discovery_: How to find locations? Where am I?
 - _Connect_: ...
+- Plugins
+  - SideNav: Infos, <Plugin> (Wiki)
+  - Tabs: 
+    - Interests 
+       - Notifications per Interest: <Plugin>
+    - Locations
+    - Friends
+    - Chat
+    - Feed --> Aggregates infos and provides component for TribeLike shell app
+    - Events
 
 ### Profile Detail View - Other ones (Not yet)
 - Common Interests, Locations
 - Other Interests, Locations
 - Manage Friendship 
-- Chat
-- Events / where am I going
+- Plugins
+  - Chat
+  - Events / where is other one going
+  - feed of other
 
 ### Profile List View (ProfilesSelectView) - my own
 - Lists all my Profiles
