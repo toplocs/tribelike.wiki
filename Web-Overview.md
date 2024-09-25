@@ -37,7 +37,7 @@
 - Other Interests, Locations
 - Manage Friendship 
 - Plugins
-  - Chat
+  - Chat 1:1
   - Events / where is other one going
   - feed of other
 
@@ -52,6 +52,8 @@
 ### Interest Detail View (InterestView)
 - Profiles
 - Activities
+- Tabs:
+  - Chat
 
 ### Interest Find View - all (Only Search for now)
 - Extremely many --> Search / Filter
