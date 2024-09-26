@@ -5,3 +5,10 @@
 5. on the server, run `unzip ./uploads/Archive.zip -d ./demo`
 6. `cd ./demo`
 7. `npm install`
+8. install postgres: `sudo apt install postgresql postgresql-contrib`
+9. alter user: `sudo -i -u postgres`, `psql`, `ALTER USER postgres PASSWORD 'your_new_password';`
+10. change postgres user and pw in .env
+11. cd ./demo run `npx prisma migrate dev`
+12. `npm run build`
+13. `npm install pm2 -g`
+14. `pm2 start 'npm run start' --name toplocs` --> check http://toplocs.com:3000
