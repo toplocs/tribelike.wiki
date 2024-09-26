@@ -12,3 +12,5 @@
 12. `npm run build`
 13. `npm install pm2 -g`
 14. `pm2 start 'npm run start' --name toplocs` --> check http://toplocs.com:3000
+15. `sudo apt install nginx`
+16. setup reverse proxy to port 3000
