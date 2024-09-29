@@ -31,3 +31,12 @@ Maybe: xwiki
 * discussions - make decisions together, hear everyones options / opinions (Governance)
 * votings / polls --> (Governance)
 * statistics
+
+
+== Existing Projects with potential for integrations
+- solidproject.org
+- Matrix
+- https://floss.social/
+- https://joinmastodon.org/
+- https://sleepy.bike
+- Open Hospitality Network
