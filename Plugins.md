@@ -20,7 +20,7 @@ Share KnowHow by writing it down and add related Interests / Locations.
 Maybe: xwiki
 
 
-== More
+## More
 
 * event - beach cleaning / dog sitting / tree planting
 * meetup / meetup dot com like
@@ -33,7 +33,7 @@ Maybe: xwiki
 * statistics
 
 
-== Existing Projects with potential for integrations
+## Existing Projects with potential for integrations
 - solidproject.org
 - Matrix
 - https://floss.social/
