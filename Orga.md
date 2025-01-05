@@ -1,3 +1,7 @@
+# Communication
+
+Discord
+
 # Definitions to keep in Mind
 
 When adding use cases, user stories and features keep this mind.
