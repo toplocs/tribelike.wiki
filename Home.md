@@ -9,6 +9,7 @@ https://github.com/toplocs/tribelike/wiki/Project-Idea
 
 ## Relations
 
+```
             Profile     Location    Interest
 
 Profile     n:m         n:m         n:m  
@@ -37,3 +38,4 @@ Interest                            n:m
 
 
 Profile x Profile x Interest: (n:m:l) Gov:Trust
+```
