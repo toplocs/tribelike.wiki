@@ -19,7 +19,7 @@ Profile     n:m         n:m         n:m
                         Been        Expert
                         Want to go  Learning
                         Curious     Curious
-                        Watching    Watching
+                                    Watching
                         Value       Value
                         Supporting  Supporting
                         Limit       Limit
